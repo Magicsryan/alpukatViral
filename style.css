@@ -1,0 +1,225 @@
+html {
+    scroll-behavior: smooth;
+}
+/* ==========================================
+   STYLE UTAMA - NUSANTARAVIBE
+========================================== */
+
+/* Warna Utama */
+:root {
+    --emas: #D4AF37;
+    --merah: #B22234;
+    --putih: #FFFFFF;
+    --hitam: #212529;
+    --hijau: #2E8B57;
+}
+
+/* Umum */
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding-top: 56px; /* Sesuai tinggi navbar fixed */
+}
+
+.text-gold {
+    color: var(--emas) !important;
+}
+
+.bg-gold {
+    background-color: var(--emas) !important;
+}
+
+.btn-gold {
+    background-color: var(--emas);
+    color: var(--putih);
+    border: 2px solid var(--emas);
+}
+
+.btn-gold:hover {
+    background-color: #b8860b;
+    border-color: #b8860b;
+    color: var(--putih);
+}
+
+.btn-outline-gold {
+    border-color: var(--emas);
+    color: var(--emas);
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--emas);
+    color: white;
+}
+
+/* Bagian Hero */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://picsum.photos/id/1059/1920/1080');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Header Halaman */
+.page-header {
+    background: linear-gradient(135deg, var(--emas), #b8860b);
+}
+
+/* Kartu Destinasi */
+.destination-card {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+}
+
+.destination-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Navigasi Aktif */
+.navbar-nav .nav-link.active {
+    color: var(--emas) !important;
+    font-weight: bold;
+    border-bottom: 2px solid var(--emas);
+}
+
+    .letter-spacing{
+        letter-spacing: 3px;
+    }
+
+    .feature-card{
+        border-radius: 20px;
+        transition: all 0.4s ease;
+        background: #ffffff;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .feature-card:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.12) !important;
+    }
+
+    .feature-card::before{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(to right, #8D6E63, #2E7D32);
+    }
+
+    .icon-box{
+        width: 90px;
+        height: 90px;
+        margin: auto;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #8D6E63, #4E342E);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 35px;
+        transition: 0.3s;
+    }
+
+    .feature-card:hover .icon-box{
+        transform: scale(1.1) rotate(5deg);
+        background: linear-gradient(135deg, #2E7D32, #66BB6A);
+    }
+
+    .feature-card h4{
+        color: #4E342E;
+    }
+
+    .feature-card p{
+        font-size: 15px;
+        line-height: 1.8;
+    }
+  .destination-section{
+        background: linear-gradient(to bottom, #ffffff, #f5f1ea);
+    }
+
+    .destination-subtitle{
+        letter-spacing: 3px;
+    }
+
+    .destination-title{
+        color: #4E342E;
+    }
+
+    .destination-desc{
+        max-width: 760px;
+        line-height: 1.8;
+    }
+
+    .destination-card{
+        border-radius: 22px;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        background: #fff;
+    }
+
+    .destination-card:hover{
+        transform: translateY(-10px);
+    }
+
+    .destination-image{
+        position: relative;
+        overflow: hidden;
+        height: 260px;
+    }
+
+    .destination-image img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.5s ease;
+    }
+
+    .destination-card:hover img{
+        transform: scale(1.1);
+    }
+
+    .destination-overlay{
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        background: rgba(0,0,0,0.65);
+        color: white;
+        padding: 8px 18px;
+        border-radius: 50px;
+        font-size: 14px;
+        backdrop-filter: blur(5px);
+    }
+
+    .destination-card h3{
+        color: #4E342E;
+    }
+
+    .destination-location{
+        color: #2E7D32;
+        font-weight: 600;
+    }
+
+    .destination-location i{
+        margin-right: 5px;
+    }
+
+    .btn-success{
+        background: linear-gradient(135deg, #2E7D32, #43A047);
+        border: none;
+        transition: 0.3s ease;
+    }
+
+    .btn-success:hover{
+        transform: scale(1.05);
+    }

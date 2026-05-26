@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - NusantaraVibe</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gold" href="index.html">🌏 NUSANTARAVIBE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="panduan.html">Panduan Wisata</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header bg-gold text-white py-5 mt-5">
+        <div class="container">
+            <h1 class="fw-bold">Hubungi Kami</h1>
+            <p>Berikan masukan atau ajukan pertanyaan seputar budaya Nusantara</p>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h3 class="fw-bold mb-4">Formulir Pesan</h3>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="nama" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Subjek</label>
+                            <select class="form-select" id="subjek">
+                                <option>Informasi Destinasi</option>
+                                <option>Koreksi Data Budaya</option>
+                                <option>Kerjasama</option>
+                                <option>Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Pesan</label>
+                            <textarea class="form-control" id="pesan" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold">Kirim Pesan</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="fw-bold mb-4">Informasi Proyek</h3>
+                    <p>Website pemandu wisata yang fokus pada desa adat,situs sejarah tersembunyi,dan filosofi kebudayaan lokal di Indonesia.</p>
+                    
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-2"><i class="fas fa-user-circle text-gold"></i> <strong>Dibuat Oleh:</strong>Kelompok alpukat</li>
+                        <li class="mb-2"><i class="fas fa-building text-gold"></i> <strong>Instansi:</strong> Universitas satya terra bhinneka</li>
+                        <li class="mb-2"><i class="fas fa-map-marker-alt text-gold"></i> <strong>Lokasi:</strong> Medan, Sumatera Utara</li>
+                    </ul>
+
+                    <!-- Elemen untuk Demo Javascript -->
+                    <div class="mt-5 p-3 bg-light rounded" id="demoJQuery">
+                        <h5>Fitur Interaktif (jQuery)</h5>
+                        <p>Klik tombol di bawah untuk melihat efek teknologi yang digunakan:</p>
+                        <button class="btn btn-dark btn-sm" id="ubahWarna">Ubah Warna Latar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center"><p>&copy; 2026 NusantaraVibe | Tugas Akhir Perancangan Web</p></div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

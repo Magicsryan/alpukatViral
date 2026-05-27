@@ -1,97 +1,328 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
+<!doctype html>
+<html lang="id-ID">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="[Nama Kamu] - NusantaraVibes" />
+    <meta
+      name="description"
+      content="Hubungi tim NusantaraVibes. Kami siap melayani pertanyaan, saran, dan kebutuhan informasi wisata Anda seputar destinasi Sumatera Utara."
+    />
+    <meta
+      name="keywords"
+      content="Kontak NusantaraVibes, Hubungi Kami, Bantuan Wisata, Alamat, Telepon, Email, Sumatera Utara"
+    />
+    <title>Kontak Kami - NusantaraVibes</title>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kontak - NusantaraVibe</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
+    <link rel="icon" type="image/x-icon" href="images/logo-nusantara.ico" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Panggil file CSS terpisah -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigasi -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <!-- BRAND / LOGO -->
+        <a
+          class="navbar-brand d-flex align-items-center fw-bold text-warning"
+          href="index.html"
+        >
+          <!-- LOGO -->
+          <img
+            src="../image/logo.png"
+            alt="Logo NusantaraVibes"
+            style="
+              width: 42px;
+              height: 42px;
+              object-fit: cover;
+              border-radius: 50%;
+              margin-right: 12px;
+              border: 2px solid #ffc107;
+              padding: 2px;
+              background-color: white;
+            "
+          />
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold text-gold" href="index.html">🌏 NUSANTARAVIBE</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
-                    <li class="nav-item"><a class="nav-link" href="destinasi.html">Destinasi</a></li>
-                    <li class="nav-item"><a class="nav-link" href="panduan.html">Panduan Wisata</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="kontak.html">Kontak</a></li>
-                </ul>
-            </div>
+          <!-- TEXT -->
+          <span class="fs-5"> NUSANTARAVIBES </span>
+        </a>
+
+        <!-- TOGGLER -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"> Beranda </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html"> Tentang </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="destinasi.html"> Destinasi </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="panduan.html"> Panduan Wisata </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-semibold text-warning"
+                href="kontak.html"
+              >
+                Kontak
+              </a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
 
-    <section class="page-header bg-gold text-white py-5 mt-5">
-        <div class="container">
-            <h1 class="fw-bold">Hubungi Kami</h1>
-            <p>Berikan masukan atau ajukan pertanyaan seputar budaya Nusantara</p>
-        </div>
+    <!-- Header Halaman -->
+    <section class="page-header">
+      <div class="container text-center">
+        <h1 class="fw-bold">📞 Hubungi NusantaraVibes</h1>
+        <p class="lead">
+          Kami siap melayani pertanyaan, saran, dan kebutuhan informasi wisata
+          Anda
+        </p>
+      </div>
     </section>
 
+    <!-- Konten Utama -->
     <section class="py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6">
-                    <h3 class="fw-bold mb-4">Formulir Pesan</h3>
-                    <form id="contactForm">
-                        <div class="mb-3">
-                            <label class="form-label">Nama Lengkap</label>
-                            <input type="text" class="form-control" id="nama" required>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label">Email</label>
-                            <input type="email" class="form-control" id="email" required>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label">Subjek</label>
-                            <select class="form-select" id="subjek">
-                                <option>Informasi Destinasi</option>
-                                <option>Koreksi Data Budaya</option>
-                                <option>Kerjasama</option>
-                                <option>Lainnya</option>
-                            </select>
-                        </div>
-                        <div class="mb-3">
-                            <label class="form-label">Pesan</label>
-                            <textarea class="form-control" id="pesan" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-gold">Kirim Pesan</button>
-                    </form>
-                </div>
-                <div class="col-md-6">
-                    <h3 class="fw-bold mb-4">Informasi Proyek</h3>
-                    <p>Website pemandu wisata yang fokus pada desa adat,situs sejarah tersembunyi,dan filosofi kebudayaan lokal di Indonesia.</p>
-                    
-                    <ul class="list-unstyled mt-4">
-                        <li class="mb-2"><i class="fas fa-user-circle text-gold"></i> <strong>Dibuat Oleh:</strong>Kelompok alpukat</li>
-                        <li class="mb-2"><i class="fas fa-building text-gold"></i> <strong>Instansi:</strong> Universitas satya terra bhinneka</li>
-                        <li class="mb-2"><i class="fas fa-map-marker-alt text-gold"></i> <strong>Lokasi:</strong> Medan, Sumatera Utara</li>
-                    </ul>
+      <div class="container">
+        <div class="row g-4">
+          <!-- Bagian Informasi Kontak -->
+          <div class="col-lg-4">
+            <h3 class="mb-4 text-center text-md-start">Informasi Resmi</h3>
 
-                    <!-- Elemen untuk Demo Javascript -->
-                    <div class="mt-5 p-3 bg-light rounded" id="demoJQuery">
-                        <h5>Fitur Interaktif (jQuery)</h5>
-                        <p>Klik tombol di bawah untuk melihat efek teknologi yang digunakan:</p>
-                        <button class="btn btn-dark btn-sm" id="ubahWarna">Ubah Warna Latar</button>
-                    </div>
-                </div>
+            <div class="info-card text-center text-md-start">
+              <div class="icon-box mx-auto mx-md-0">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h5 class="fw-bold">Alamat Kantor</h5>
+              <p class="text-muted mb-0">
+                Jl. Sunggal Gg. Bakul, Sunggal, Kec. Medan Sunggal, Kota Medan,
+                Sumatera Utara 20128<br />
+                <small class="text-primary"
+                  >(Kantor Pusat NusantaraVibes)</small
+                >
+              </p>
             </div>
+
+            <div class="info-card text-center text-md-start">
+              <div class="icon-box mx-auto mx-md-0">
+                <i class="fas fa-phone-volume"></i>
+              </div>
+              <h5 class="fw-bold">Telepon & WhatsApp</h5>
+              <p class="text-muted mb-0">
+                <strong>Layanan Utama:</strong> +62 812-9876-5432<br />
+                <strong>Informasi Wisata:</strong> +62 822-1122-3344<br />
+                <strong>Jam Kerja:</strong> Senin - Jumat (08.00 - 17.00 WIB)<br />
+                <small class="text-primary"
+                  >*Di luar jam kerja, pesan dibalas hari kerja
+                  berikutnya</small
+                >
+              </p>
+            </div>
+
+            <div class="info-card text-center text-md-start">
+              <div class="icon-box mx-auto mx-md-0">
+                <i class="fas fa-envelope-open-text"></i>
+              </div>
+              <h5 class="fw-bold">Alamat Email</h5>
+              <p class="text-muted mb-0">
+                <strong>Umum & Kerjasama:</strong> info@nusantaravibes.id<br />
+                <strong>Layanan Pengunjung:</strong>
+                layanan@nusantaravibes.id<br />
+                <strong>Admin:</strong> admin@nusantaravibes.id
+              </p>
+            </div>
+
+            <div class="info-card text-center text-md-start">
+              <div class="icon-box mx-auto mx-md-0">
+                <i class="fas fa-hashtag"></i>
+              </div>
+              <h5 class="fw-bold">Media Sosial</h5>
+              <p class="text-muted mb-0">
+                <i class="fab fa-instagram me-1"></i> @nusantaravibes<br />
+                <i class="fab fa-facebook me-1"></i> Nusantara Vibes Official<br />
+                <i class="fab fa-youtube me-1"></i> NusantaraVibes Channel<br />
+                <i class="fab fa-tiktok me-1"></i> @nusantaravibes
+              </p>
+            </div>
+          </div>
+
+          <!-- Bagian Formulir Pesan -->
+          <div class="col-lg-8">
+            <h3 class="mb-4 text-center text-md-start">
+              Kirim Pesan ke NusantaraVibes
+            </h3>
+            <div class="form-card">
+              <form action="#" method="post">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="namaLengkap" class="form-label"
+                      >Nama Lengkap <span class="text-danger">*</span></label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="namaLengkap"
+                      placeholder="Contoh: Budi Santoso"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="emailUser" class="form-label"
+                      >Alamat Email <span class="text-danger">*</span></label
+                    >
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="emailUser"
+                      placeholder="contoh@email.com"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="teleponUser" class="form-label"
+                      >Nomor WhatsApp / Telepon</label
+                    >
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="teleponUser"
+                      placeholder="0812xxxxxxxxx"
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="kategoriPesan" class="form-label"
+                      >Kategori Pesan <span class="text-danger">*</span></label
+                    >
+                    <select class="form-select" id="kategoriPesan" required>
+                      <option value="" disabled selected>
+                        Pilih kategori pesan...
+                      </option>
+                      <option>
+                        Informasi Destinasi (Orangutan Haven, Desa Lingga, Candi
+                        Bahal)
+                      </option>
+                      <option>Pertanyaan Panduan & Akses Lokasi</option>
+                      <option>Reservasi & Kunjungan Kelompok</option>
+                      <option>Kerjasama & Mitra</option>
+                      <option>Kritik, Saran & Masukan</option>
+                      <option>Laporan Kendala Website NusantaraVibes</option>
+                      <option>Lainnya</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="isiPesan" class="form-label"
+                      >Isi Pesan Anda <span class="text-danger">*</span></label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="isiPesan"
+                      rows="6"
+                      placeholder="Tuliskan pertanyaan, saran, atau pesan Anda secara lengkap..."
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="persetujuan"
+                        required
+                      />
+                      <label
+                        class="form-check-label text-muted"
+                        for="persetujuan"
+                      >
+                        Saya menyetujui kebijakan privasi data
+                        <strong>NusantaraVibes</strong>.
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12 text-center mt-3">
+                    <button type="submit" class="btn btn-nusantara btn-lg">
+                      <i class="fas fa-paper-plane me-2"></i> Kirim Pesan
+                      Sekarang
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
         </div>
+
+        <!-- Bagian Peta Lokasi -->
+        <div class="mt-5">
+          <h3 class="mb-4 text-center">📍 Lokasi Kantor NusantaraVibes</h3>
+          <div class="map-area">
+            <i class="fas fa-map-marked-alt fa-4x text-muted mb-3"></i>
+            <p class="text-muted mb-1">
+              Kantor pusat NusantaraVibes, Kota Medan, Sumatera Utara
+            </p>
+            <small class="text-secondary"
+              >*Peta interaktif dapat ditambahkan di sini</small
+            >
+          </div>
+        </div>
+
+        <!-- Bagian Bantuan Cepat -->
+        <div class="card mt-5 border-0 shadow-sm">
+          <div class="card-body p-4 text-center">
+            <h5 class="text-muted mb-3">💡 Bantuan Cepat NusantaraVibes</h5>
+            <p class="mb-0 small">
+              Sebelum mengirim pesan, pastikan Anda sudah membaca halaman
+              <a
+                href="panduan.html"
+                class="text-decoration-none fw-bold text-warning"
+                >Panduan Wisata</a
+              >. Tim <strong>NusantaraVibes</strong> akan membalas pesan Anda
+              maksimal dalam 1x24 jam pada hari kerja.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- Footer -->
     <footer class="bg-dark text-white py-4">
-        <div class="container text-center"><p>&copy; 2026 NusantaraVibe | Tugas Akhir Perancangan Web</p></div>
+      <div class="container text-center">
+        <p class="mb-0 small">
+          &copy; 2026 NusantaraVibes | Tugas Akhir Perancangan Web | Semua Hak
+          Dilindungi
+        </p>
+      </div>
     </footer>
 
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
-</body>
+  </body>
 </html>

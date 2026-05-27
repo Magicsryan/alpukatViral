@@ -1,99 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id-ID">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="[Nama Kamu] - NusantaraVibe">
-    <meta name="description" content="Desa Lingga: Desa budaya suku Karo, bekas pusat Kerajaan Lingga dengan rumah adat berumur ratusan tahun di Sumatera Utara.">
-    <meta name="keywords" content="Desa Lingga, Karo, Rumah Adat, Wisata Budaya">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="[Nama Kamu] - NusantaraVibe" />
+    <meta
+      name="description"
+      content="Desa Lingga: Desa budaya suku Karo, bekas pusat Kerajaan Lingga dengan rumah adat berumur ratusan tahun di Sumatera Utara."
+    />
+    <meta
+      name="keywords"
+      content="Desa Lingga, Karo, Rumah Adat, Wisata Budaya"
+    />
     <title>Desa Lingga - NusantaraVibe</title>
 
-    <link rel="icon" type="image/x-icon" href="images/logo-nusantara.ico">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo-nusantara.ico" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <style>
-        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
-        .page-header { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); color: white; padding: 60px 0; }
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f8f9fa;
+      }
+      .page-header {
+        background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        color: white;
+        padding: 60px 0;
+      }
     </style>
-</head>
-<body>
-
+  </head>
+  <body>
     <!-- Navigasi -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="index.html">🌏 NUSANTARAVIBE</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="destinasi.html">Destinasi</a></li>
-                    <li class="nav-item"><a class="nav-link" href="panduan.html">Panduan Wisata</a></li>
-                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
-                </ul>
-            </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <!-- BRAND / LOGO -->
+        <a
+          class="navbar-brand d-flex align-items-center fw-bold text-warning"
+          href="index.html"
+        >
+          <!-- LOGO -->
+          <img
+            src="../image/logo.png"
+            alt="Logo NusantaraVibes"
+            style="
+              width: 42px;
+              height: 42px;
+              object-fit: cover;
+              border-radius: 50%;
+              margin-right: 12px;
+              border: 2px solid #ffc107;
+              padding: 2px;
+              background-color: white;
+            "
+          />
+
+          <!-- TEXT -->
+          <span class="fs-5"> NUSANTARAVIBES </span>
+        </a>
+
+        <!-- TOGGLER -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-semibold text-warning"
+                href="index.html"
+              >
+                Beranda
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html"> Tentang </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="destinasi.html"> Destinasi </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="panduan.html"> Panduan Wisata </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="kontak.html"> Kontak </a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
 
     <!-- Header -->
     <section class="page-header mt-5">
-        <div class="container text-center">
-            <h1 class="fw-bold">🏡 Desa Lingga</h1>
-            <p class="lead">Desa Budaya Suku Karo - Sumatera Utara</p>
-        </div>
+      <div class="container text-center">
+        <h1 class="fw-bold">🏡 Desa Lingga</h1>
+        <p class="lead">Desa Budaya Suku Karo - Sumatera Utara</p>
+      </div>
     </section>
 
     <!-- Konten -->
     <section class="py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <img src="c:\Users\LENOVO\Downloads\desa-lingga.jpg" alt="Desa Lingga" class="img-fluid rounded shadow mb-4">
-                    
-                    <h4 class="text-primary"><i class="fas fa-map-marker-alt me-2"></i>Lokasi</h4>
-                    <p>Kecamatan Simpang Empat, Kabupaten Karo, Sumatera Utara. Sekitar 15 km dari Berastagi, berada di ketinggian ±1.200 mdpl dengan udara sangat sejuk.</p>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <img
+              src="c:\Users\LENOVO\Downloads\desa-lingga.jpg"
+              alt="Desa Lingga"
+              class="img-fluid rounded shadow mb-4"
+            />
 
-                    <h4 class="mt-4 text-primary"><i class="fas fa-history me-2"></i>Sejarah</h4>
-                    <p>Desa Lingga adalah desa budaya suku Karo yang sudah ada sejak ratusan tahun lalu. Desa ini terkenal karena masih mempertahankan Rumah Adat Siwaluh Jabu, rumah tradisional Karo yang dihuni beberapa keluarga sekaligus. Desa Lingga dulu menjadi pusat permukiman dan budaya masyarakat Karo, serta berkembang dari hasil pertanian. Hingga sekarang, desa ini tetap menjaga adat dan budaya Karo dan menjadi tempat wisata budaya di Sumatera Utara.</p>
+            <h4 class="text-primary">
+              <i class="fas fa-map-marker-alt me-2"></i>Lokasi
+            </h4>
+            <p>
+              Kecamatan Simpang Empat, Kabupaten Karo, Sumatera Utara. Sekitar
+              15 km dari Berastagi, berada di ketinggian ±1.200 mdpl dengan
+              udara sangat sejuk.
+            </p>
 
-                    <h4 class="mt-4 text-primary"><i class="fas fa-gem me-2"></i>Keunikan</h4>
-                    <ul class="list-group list-group-flush mb-3">
-                        <li class="list-group-item"><strong>Rumah Adat:</strong> rumah Siwaluh Jabu yang dihuni beberapa keluarga, dibangun tanpa paku, memiliki atap tinggi khas Karo, serta menjadi simbol kebersamaan dan budaya masyarakat Karo.</li>
-                        <li class="list-group-item"><strong>Sarana Adat:</strong> jambur (balai pertemuan adat), tempat pelaksanaan upacara adat, serta perlengkapan tradisional seperti pakaian adat dan alat musik khas Karo yang digunakan dalam kegiatan budaya dan adat istiadat.</li>
-                        <li class="list-group-item"><strong>Suasana:</strong>terasa sejuk, tenang, dan masih kental dengan budaya Karo. Lingkungan desa dipenuhi rumah adat tradisional, masyarakat yang ramah, serta suasana alami khas dataran tinggi yang membuat desa ini nyaman dan menarik untuk wisata budaya.</li>
-                    </ul>
-                </div>
+            <h4 class="mt-4 text-primary">
+              <i class="fas fa-history me-2"></i>Sejarah
+            </h4>
+            <p>
+              Desa Lingga adalah desa budaya suku Karo yang sudah ada sejak
+              ratusan tahun lalu. Desa ini terkenal karena masih mempertahankan
+              Rumah Adat Siwaluh Jabu, rumah tradisional Karo yang dihuni
+              beberapa keluarga sekaligus. Desa Lingga dulu menjadi pusat
+              permukiman dan budaya masyarakat Karo, serta berkembang dari hasil
+              pertanian. Hingga sekarang, desa ini tetap menjaga adat dan budaya
+              Karo dan menjadi tempat wisata budaya di Sumatera Utara.
+            </p>
 
-                <div class="col-lg-4">
-                    <div class="card shadow-sm">
-                        <div class="card-header bg-primary text-white">
-                            <h5 class="mb-0">Info Wisata</h5>
-                        </div>
-                        <div class="card-body">
-                            <p><strong>Julukan:</strong> Desa Budaya Tertua</p>
-                            <p><strong>Ketinggian:</strong> 1.200 mdpl</p>
-                            <p><strong>Waktu:</strong> Pagi - Sore</p>
-                            <hr>
-                            <p class="text-success small"><strong>Nilai:</strong> Contoh arsitektur & budaya Karo yang masih lestari.</p>
-                        </div>
-                    </div>
-                </div>
+            <h4 class="mt-4 text-primary">
+              <i class="fas fa-gem me-2"></i>Keunikan
+            </h4>
+            <ul class="list-group list-group-flush mb-3">
+              <li class="list-group-item">
+                <strong>Rumah Adat:</strong> rumah Siwaluh Jabu yang dihuni
+                beberapa keluarga, dibangun tanpa paku, memiliki atap tinggi
+                khas Karo, serta menjadi simbol kebersamaan dan budaya
+                masyarakat Karo.
+              </li>
+              <li class="list-group-item">
+                <strong>Sarana Adat:</strong> jambur (balai pertemuan adat),
+                tempat pelaksanaan upacara adat, serta perlengkapan tradisional
+                seperti pakaian adat dan alat musik khas Karo yang digunakan
+                dalam kegiatan budaya dan adat istiadat.
+              </li>
+              <li class="list-group-item">
+                <strong>Suasana:</strong>terasa sejuk, tenang, dan masih kental
+                dengan budaya Karo. Lingkungan desa dipenuhi rumah adat
+                tradisional, masyarakat yang ramah, serta suasana alami khas
+                dataran tinggi yang membuat desa ini nyaman dan menarik untuk
+                wisata budaya.
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="card shadow-sm">
+              <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Info Wisata</h5>
+              </div>
+              <div class="card-body">
+                <p><strong>Julukan:</strong> Desa Budaya Tertua</p>
+                <p><strong>Ketinggian:</strong> 1.200 mdpl</p>
+                <p><strong>Waktu:</strong> Pagi - Sore</p>
+                <hr />
+                <p class="text-success small">
+                  <strong>Nilai:</strong> Contoh arsitektur & budaya Karo yang
+                  masih lestari.
+                </p>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="bg-dark text-white py-4">
-        <div class="container text-center">
-            <p>&copy; 2026 NusantaraVibe</p>
-        </div>
+      <div class="container text-center">
+        <p>&copy; 2026 NusantaraVibe</p>
+      </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+  </body>
 </html>

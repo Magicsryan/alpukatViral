@@ -22,22 +22,73 @@
 <body>
 
     <!-- Navigasi -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="index.html">🌏 NUSANTARAVIBE</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="destinasi.html">Destinasi</a></li>
-                    <li class="nav-item"><a class="nav-link" href="panduan.html">Panduan Wisata</a></li>
-                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
-                </ul>
-            </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <!-- BRAND / LOGO -->
+        <a
+          class="navbar-brand d-flex align-items-center fw-bold text-warning"
+          href="index.html"
+        >
+          <!-- LOGO -->
+          <img
+            src="../image/logo.png"
+            alt="Logo NusantaraVibes"
+            style="
+              width: 42px;
+              height: 42px;
+              object-fit: cover;
+              border-radius: 50%;
+              margin-right: 12px;
+              border: 2px solid #ffc107;
+              padding: 2px;
+              background-color: white;
+            "
+          />
+
+          <!-- TEXT -->
+          <span class="fs-5"> NUSANTARAVIBES </span>
+        </a>
+
+        <!-- TOGGLER -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-semibold text-warning"
+                href="index.html"
+              >
+                Beranda
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html"> Tentang </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="destinasi.html"> Destinasi </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="panduan.html"> Panduan Wisata </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="kontak.html"> Kontak </a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
 
     <!-- Header -->

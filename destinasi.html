@@ -1,140 +1,644 @@
-<!DOCTYPE html>
-<html lang="id-ID">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="[Nama Kamu] - NusantaraVibe">
-    <meta name="description" content="Daftar lengkap destinasi wisata budaya, sejarah, dan alam di Sumatera Utara: Orangutan Haven, Desa Lingga, dan Candi Bahal.">
-    <meta name="keywords" content="Destinasi Wisata, Sumatera Utara, Orangutan Haven, Desa Lingga, Candi Bahal, Wisata Budaya, Wisata Sejarah, Wisata Alam">
-    <meta name="copyright" content="2026 NusantaraVibe">
-    <meta name="robots" content="index, follow">
-    
-    <title>Daftar Destinasi - NusantaraVibe</title>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Ikon Website -->
-    <link rel="icon" type="image/x-icon" href="images/logo-nusantara.ico">
+    <title>NusantaraVibe - Destinasi Budaya Indonesia</title>
 
-    <!-- Font Tambahan -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
-    <!-- CSS & Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    
-    <meta http-equiv="Content-Language" content="id">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
 
-    <style>
-        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
-        .page-header { background-color: #92400e; /* Warna Emas/Coklat Khas */ background-image: linear-gradient(135deg, #92400e 0%, #b45309 100%); }
-        .card { transition: all 0.3s ease; border: none; border-radius: 12px; overflow: hidden; }
-        .card:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
-        .card-img-top { height: 220px; object-fit: cover; }
-        .badge-custom { position: absolute; top: 15px; right: 15px; z-index: 2; font-size: 0.8rem; }
-    </style>
-</head>
-<body>
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-    <!-- Navigasi -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="index.html">🌏 NUSANTARAVIBE</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="destinasi.html">Destinasi</a></li>
-                    <li class="nav-item"><a class="nav-link" href="panduan.html">Panduan Wisata</a></li>
-                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
-                </ul>
-            </div>
+  <body
+    style="
+      font-family: &quot;Poppins&quot;, sans-serif;
+      background-color: #f6f3ee;
+    "
+  >
+    <!-- ====================================================== -->
+    <!-- NAVBAR -->
+    <!-- ====================================================== -->
+
+    <!-- ====================================================== -->
+    <!-- NAVBAR DENGAN LOGO -->
+    <!-- ====================================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <!-- BRAND / LOGO -->
+        <a
+          class="navbar-brand d-flex align-items-center fw-bold text-warning"
+          href="index.html"
+        >
+          <!-- LOGO -->
+          <img
+            src="../image/logo.png"
+            alt="Logo NusantaraVibes"
+            style="
+              width: 42px;
+              height: 42px;
+              object-fit: cover;
+              border-radius: 50%;
+              margin-right: 12px;
+              border: 2px solid #ffc107;
+              padding: 2px;
+              background-color: white;
+            "
+          />
+
+          <!-- TEXT -->
+          <span class="fs-5"> NUSANTARAVIBES </span>
+        </a>
+
+        <!-- TOGGLER -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"> Beranda </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html"> Tentang </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-semibold text-warning"
+                href="destinasi.html"
+              >
+                Destinasi
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="panduan.html"> Panduan Wisata </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="kontak.html"> Kontak </a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
+    <!-- ====================================================== -->
+    <!-- HERO SECTION -->
+    <!-- ====================================================== -->
 
-    <!-- Header Halaman -->
-    <section class="page-header text-white py-5 mt-5">
-        <div class="container text-center">
-            <h1 class="fw-bold mb-2">📌 Jelajahi Destinasi Kami</h1>
-            <p class="lead">Temukan kekayaan budaya, sejarah, dan alam yang menakjubkan di Sumatera Utara</p>
-        </div>
+    <section
+      class="d-flex align-items-center text-white"
+      style="
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+          url(&quot;https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=1600&auto=format&fit=crop&quot;);
+        background-size: cover;
+        background-position: center;
+        min-height: 90vh;
+        margin-top: 56px;
+      "
+    >
+      <div class="container text-center">
+        <span
+          class="badge bg-warning text-dark rounded-pill px-4 py-2 fs-6 mb-4"
+        >
+          ✨ Ensiklopedia & Panduan Wisata Budaya Indonesia
+        </span>
+
+        <h1 class="display-3 fw-bold mb-4">
+          Jelajahi Kekayaan Budaya Nusantara
+        </h1>
+
+        <p class="lead mx-auto" style="max-width: 850px; line-height: 2">
+          NusantaraVibe menghadirkan pengalaman eksplorasi budaya, sejarah, desa
+          adat, dan filosofi kehidupan masyarakat Indonesia dalam satu platform
+          wisata interaktif modern.
+        </p>
+      </div>
     </section>
 
-    <!-- Daftar Destinasi -->
+    <!-- ====================================================== -->
+    <!-- DESTINASI -->
+    <!-- ====================================================== -->
+
     <section class="py-5">
-        <div class="container">
-            <div class="row g-4">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-5 fw-bold mb-3">Destinasi Pilihan Nusantara</h2>
 
-                <!-- KARTU 1: ORANGUTAN HAVEN -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card h-100 shadow-sm position-relative">
-                        <span class="badge bg-success badge-custom">Wisata Alam & Konservasi</span>
-                        <img src="../image/Pulau-Buatan-untuk-Orangutan-1.jpeg" class="card-img-top" alt="Orangutan Haven Sumatera Utara">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold text-dark">🦧 Orangutan Haven</h5>
-                            <h6 class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i> Kab. Langkat, Sumut</h6>
-                            <p class="card-text text-muted small">Tempat perlindungan permanen pertama di dunia bagi orangutan yang tidak bisa kembali ke alam liar. Kawasan seluas 48 hektar dengan konsep pulau alami.</p>
-                        </div>
-                        <div class="card-footer bg-white border-0 d-grid">
-                            <!-- ✅ LINK SUDAH DIUBAH KE FILE DETAIL YANG TEPAT -->
-                            <a href="detail_orangutan.html" class="btn btn-outline-success">Lihat Detail & Informasi</a>
-                        </div>
-                    </div>
-                </div>
+          <p
+            class="text-secondary mx-auto"
+            style="max-width: 800px; line-height: 1.9"
+          >
+            Temukan desa adat, situs sejarah, dan wisata budaya terbaik
+            Indonesia yang menyimpan cerita, nilai kehidupan, serta filosofi
+            budaya Nusantara.
+          </p>
+        </div>
 
-                <!-- KARTU 2: DESA LINGGA -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card h-100 shadow-sm position-relative">
-                        <span class="badge bg-primary badge-custom">Wisata Budaya & Adat</span>
-                        <img src="../image/desa-lingga.jpg" class="card-img-top" alt="Desa Lingga Karo">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold text-dark">🏡 Desa Lingga</h5>
-                            <h6 class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i> Kab. Karo, Sumut</h6>
-                            <p class="card-text text-muted small">Desa budaya peninggalan Kerajaan Lingga. Memiliki rumah adat Karo berumur ratusan tahun yang masih asli, utuh, dan dihuni keturunan raja-raja masa lalu.</p>
-                        </div>
-                        <div class="card-footer bg-white border-0 d-grid">
-                            <!-- ✅ LINK SUDAH DIUBAH KE FILE DETAIL YANG TEPAT -->
-                            <a href="detail_desalingga.html" class="btn btn-outline-primary">Lihat Detail & Informasi</a>
-                        </div>
-                    </div>
-                </div>
+        <div class="row g-4">
+          <!-- ====================================================== -->
+          <!-- DESA LINGGA -->
+          <!-- ====================================================== -->
 
-                <!-- KARTU 3: CANDI BAHAL -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card h-100 shadow-sm position-relative">
-                        <span class="badge bg-danger badge-custom">Wisata Sejarah & Peninggalan</span>
-                        <img src="../image/candi bahal.jpg" class="card-img-top" alt="Candi Bahal Padang Lawas">
-                        <div class="card-body">
-                            <h5 class="card-title fw-bold text-dark">🏛️ Candi Bahal <small class="text-muted">(Biaro Bahal)</small></h5>
-                            <h6 class="text-muted mb-2"><i class="fas fa-map-marker-alt me-1"></i> Kab. Padang Lawas, Sumut</h6>
-                            <p class="card-text text-muted small">Kompleks candi Buddha terbesar di Sumatera Utara, peninggalan Kerajaan Pannai abad ke-11–13 Masehi. Terdiri dari 3 bangunan candi yang berjejer indah.</p>
-                        </div>
-                        <div class="card-footer bg-white border-0 d-grid">
-                            <!-- ✅ LINK SUDAH DIUBAH KE FILE DETAIL YANG TEPAT -->
-                            <a href="detail_candibahal.html" class="btn btn-outline-danger">Lihat Detail & Informasi</a>
-                        </div>
-                    </div>
-                </div>
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="card border-0 shadow-lg rounded-5 overflow-hidden h-100"
+            >
+              <img
+                src="../image/desa-lingga.jpg"
+                class="card-img-top"
+                style="height: 270px; object-fit: cover"
+                alt="Desa Lingga"
+              />
 
-            </div> <!-- /row -->
-        </div> <!-- /container -->
+              <div class="card-body p-4">
+                <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">
+                  Wisata Budaya
+                </span>
+
+                <h3 class="fw-bold mb-3">🏡 Desa Lingga</h3>
+
+                <p class="text-muted small mb-3">
+                  <i class="fas fa-location-dot text-danger me-2"></i>
+                  Kabupaten Karo, Sumatera Utara
+                </p>
+
+                <p class="text-secondary" style="line-height: 1.8">
+                  Desa adat peninggalan Kerajaan Lingga yang terkenal dengan
+                  rumah adat Karo berusia ratusan tahun.
+                </p>
+              </div>
+
+              <div class="card-footer bg-white border-0 p-4 pt-0">
+                <button
+                  class="btn btn-primary w-100 rounded-pill py-3 fw-semibold"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalLingga"
+                >
+                  Lihat Detail Destinasi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================================================== -->
+          <!-- CANDI BAHAL -->
+          <!-- ====================================================== -->
+
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="card border-0 shadow-lg rounded-5 overflow-hidden h-100"
+            >
+              <img
+                src="../image/candi bahal.jpg"
+                class="card-img-top"
+                style="height: 270px; object-fit: cover"
+                alt="Candi Bahal"
+              />
+
+              <div class="card-body p-4">
+                <span class="badge bg-danger rounded-pill px-3 py-2 mb-3">
+                  Wisata Sejarah
+                </span>
+
+                <h3 class="fw-bold mb-3">🏛️ Candi Bahal</h3>
+
+                <p class="text-muted small mb-3">
+                  <i class="fas fa-location-dot text-danger me-2"></i>
+                  Padang Lawas, Sumatera Utara
+                </p>
+
+                <p class="text-secondary" style="line-height: 1.8">
+                  Kompleks candi Buddha kuno peninggalan Kerajaan Pannai abad
+                  ke-11.
+                </p>
+              </div>
+
+              <div class="card-footer bg-white border-0 p-4 pt-0">
+                <button
+                  class="btn btn-danger w-100 rounded-pill py-3 fw-semibold"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalBahal"
+                >
+                  Lihat Detail Destinasi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================================================== -->
+          <!-- WAE REBO -->
+          <!-- ====================================================== -->
+
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="card border-0 shadow-lg rounded-5 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                style="height: 270px; object-fit: cover"
+                alt="Wae Rebo"
+              />
+
+              <div class="card-body p-4">
+                <span class="badge bg-secondary rounded-pill px-3 py-2 mb-3">
+                  Desa Adat
+                </span>
+
+                <h3 class="fw-bold mb-3">⛰️ Desa Wae Rebo</h3>
+
+                <p class="text-muted small mb-3">
+                  <i class="fas fa-location-dot text-danger me-2"></i>
+                  Flores, Nusa Tenggara Timur
+                </p>
+
+                <p class="text-secondary" style="line-height: 1.8">
+                  Desa adat unik di pegunungan Flores dengan rumah kerucut khas
+                  Manggarai.
+                </p>
+              </div>
+
+              <div class="card-footer bg-white border-0 p-4 pt-0">
+                <button
+                  class="btn btn-secondary w-100 rounded-pill py-3 fw-semibold"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalWaerebo"
+                >
+                  Lihat Detail Destinasi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================================================== -->
+          <!-- PENGLIPURAN -->
+          <!-- ====================================================== -->
+
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="card border-0 shadow-lg rounded-5 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                style="height: 270px; object-fit: cover"
+                alt="Desa Penglipuran"
+              />
+
+              <div class="card-body p-4">
+                <span
+                  class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-3"
+                >
+                  Budaya Bali
+                </span>
+
+                <h3 class="fw-bold mb-3">🌿 Desa Penglipuran</h3>
+
+                <p class="text-muted small mb-3">
+                  <i class="fas fa-location-dot text-danger me-2"></i>
+                  Bangli, Bali
+                </p>
+
+                <p class="text-secondary" style="line-height: 1.8">
+                  Desa adat Bali yang terkenal dengan kebersihan dan budaya
+                  tradisionalnya.
+                </p>
+              </div>
+
+              <div class="card-footer bg-white border-0 p-4 pt-0">
+                <button
+                  class="btn btn-warning text-dark w-100 rounded-pill py-3 fw-semibold"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalPenglipuran"
+                >
+                  Lihat Detail Destinasi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================================================== -->
+          <!-- DANAU TOBA -->
+          <!-- ====================================================== -->
+
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="card border-0 shadow-lg rounded-5 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                style="height: 270px; object-fit: cover"
+                alt="Danau Toba"
+              />
+
+              <div class="card-body p-4">
+                <span class="badge bg-info rounded-pill px-3 py-2 mb-3">
+                  Alam & Budaya
+                </span>
+
+                <h3 class="fw-bold mb-3">🌊 Danau Toba</h3>
+
+                <p class="text-muted small mb-3">
+                  <i class="fas fa-location-dot text-danger me-2"></i>
+                  Sumatera Utara
+                </p>
+
+                <p class="text-secondary" style="line-height: 1.8">
+                  Danau vulkanik terbesar di Indonesia dengan budaya Batak yang
+                  kaya.
+                </p>
+              </div>
+
+              <div class="card-footer bg-white border-0 p-4 pt-0">
+                <button
+                  class="btn btn-info text-white w-100 rounded-pill py-3 fw-semibold"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalToba"
+                >
+                  Lihat Detail Destinasi
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ====================================================== -->
+          <!-- BENTENG ROTTERDAM -->
+          <!-- ====================================================== -->
+
+          <div class="col-lg-4 col-md-6">
+            <div
+              class="card border-0 shadow-lg rounded-5 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
+                class="card-img-top"
+                style="height: 270px; object-fit: cover"
+                alt="Benteng Rotterdam"
+              />
+
+              <div class="card-body p-4">
+                <span class="badge bg-dark rounded-pill px-3 py-2 mb-3">
+                  Sejarah Kolonial
+                </span>
+
+                <h3 class="fw-bold mb-3">🏰 Benteng Rotterdam</h3>
+
+                <p class="text-muted small mb-3">
+                  <i class="fas fa-location-dot text-danger me-2"></i>
+                  Makassar, Sulawesi Selatan
+                </p>
+
+                <p class="text-secondary" style="line-height: 1.8">
+                  Benteng bersejarah peninggalan Kerajaan Gowa dan kolonial
+                  Belanda.
+                </p>
+              </div>
+
+              <div class="card-footer bg-white border-0 p-4 pt-0">
+                <button
+                  class="btn btn-dark w-100 rounded-pill py-3 fw-semibold"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalRotterdam"
+                >
+                  Lihat Detail Destinasi
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-4">
-        <div class="container text-center">
-            <p class="mb-0">&copy; 2026 NusantaraVibe | Tugas Akhir Perancangan Web</p>
+    <!-- ====================================================== -->
+    <!-- MODAL DESA LINGGA -->
+    <!-- ====================================================== -->
+
+    <div class="modal fade" id="modalLingga" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content rounded-5 border-0 overflow-hidden">
+          <img
+            src="../image/desa-lingga.jpg"
+            class="w-100"
+            style="height: 400px; object-fit: cover"
+          />
+
+          <div class="modal-body p-5">
+            <h2 class="fw-bold mb-4">🏡 Desa Lingga</h2>
+
+            <p class="text-secondary" style="line-height: 2">
+              Desa Lingga merupakan desa adat peninggalan Kerajaan Lingga yang
+              telah berdiri selama ratusan tahun. Desa ini terkenal dengan rumah
+              adat Karo yang dibangun tanpa paku besi dan masih dihuni
+              masyarakat asli hingga sekarang.
+            </p>
+
+            <p class="text-secondary" style="line-height: 2">
+              Filosofi masyarakat Karo sangat menjunjung kebersamaan,
+              kekeluargaan, dan gotong royong. Rumah adat dianggap sebagai
+              simbol persatuan keluarga besar dalam budaya tradisional Karo.
+            </p>
+          </div>
         </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!-- MODAL CANDI BAHAL -->
+    <!-- ====================================================== -->
+
+    <div class="modal fade" id="modalBahal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content rounded-5 border-0 overflow-hidden">
+          <img
+            src="../image/candi bahal.jpg"
+            class="w-100"
+            style="height: 400px; object-fit: cover"
+          />
+
+          <div class="modal-body p-5">
+            <h2 class="fw-bold mb-4">🏛️ Candi Bahal</h2>
+
+            <p class="text-secondary" style="line-height: 2">
+              Candi Bahal merupakan kompleks candi Buddha terbesar di Sumatera
+              Utara yang berasal dari abad ke-11 hingga ke-13 pada masa Kerajaan
+              Pannai.
+            </p>
+
+            <p class="text-secondary" style="line-height: 2">
+              Situs ini menjadi bukti penting bahwa wilayah Nusantara telah
+              memiliki peradaban, spiritualitas, dan hubungan perdagangan
+              internasional sejak masa lampau.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!-- MODAL WAE REBO -->
+    <!-- ====================================================== -->
+
+    <div class="modal fade" id="modalWaerebo" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content rounded-5 border-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop"
+            class="w-100"
+            style="height: 400px; object-fit: cover"
+          />
+
+          <div class="modal-body p-5">
+            <h2 class="fw-bold mb-4">⛰️ Desa Wae Rebo</h2>
+
+            <p class="text-secondary" style="line-height: 2">
+              Wae Rebo merupakan desa adat terpencil di pegunungan Flores yang
+              terkenal dengan rumah adat berbentuk kerucut bernama Mbaru Niang.
+            </p>
+
+            <p class="text-secondary" style="line-height: 2">
+              Masyarakat Manggarai percaya bahwa keharmonisan hidup harus dijaga
+              melalui hubungan baik antara manusia, alam, dan leluhur mereka.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!-- MODAL PENGLIPURAN -->
+    <!-- ====================================================== -->
+
+    <div class="modal fade" id="modalPenglipuran" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content rounded-5 border-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1200&auto=format&fit=crop"
+            class="w-100"
+            style="height: 400px; object-fit: cover"
+          />
+
+          <div class="modal-body p-5">
+            <h2 class="fw-bold mb-4">🌿 Desa Penglipuran</h2>
+
+            <p class="text-secondary" style="line-height: 2">
+              Desa Penglipuran dikenal sebagai salah satu desa terbersih di
+              dunia dengan tata ruang tradisional Bali yang sangat terjaga.
+            </p>
+
+            <p class="text-secondary" style="line-height: 2">
+              Desa ini menerapkan filosofi "Tri Hita Karana" yang mengajarkan
+              keseimbangan hubungan manusia dengan Tuhan, sesama manusia, dan
+              alam sekitar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!-- MODAL DANAU TOBA -->
+    <!-- ====================================================== -->
+
+    <div class="modal fade" id="modalToba" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content rounded-5 border-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop"
+            class="w-100"
+            style="height: 400px; object-fit: cover"
+          />
+
+          <div class="modal-body p-5">
+            <h2 class="fw-bold mb-4">🌊 Danau Toba</h2>
+
+            <p class="text-secondary" style="line-height: 2">
+              Danau Toba merupakan danau vulkanik terbesar di Indonesia yang
+              terbentuk akibat letusan supervolcano ribuan tahun lalu.
+            </p>
+
+            <p class="text-secondary" style="line-height: 2">
+              Kawasan ini menjadi pusat budaya Batak yang menjunjung filosofi
+              kekeluargaan, marga, dan penghormatan terhadap leluhur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!-- MODAL BENTENG ROTTERDAM -->
+    <!-- ====================================================== -->
+
+    <div class="modal fade" id="modalRotterdam" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content rounded-5 border-0 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
+            class="w-100"
+            style="height: 400px; object-fit: cover"
+          />
+
+          <div class="modal-body p-5">
+            <h2 class="fw-bold mb-4">🏰 Benteng Rotterdam</h2>
+
+            <p class="text-secondary" style="line-height: 2">
+              Benteng Rotterdam merupakan benteng peninggalan Kerajaan Gowa yang
+              kemudian digunakan oleh kolonial Belanda pada abad ke-17.
+            </p>
+
+            <p class="text-secondary" style="line-height: 2">
+              Bentuk benteng menyerupai penyu yang melambangkan kekuatan dan
+              filosofi pelaut Bugis-Makassar dalam menghadapi kehidupan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!-- FOOTER -->
+    <!-- ====================================================== -->
+
+    <footer class="bg-dark text-white py-5 mt-5">
+      <div class="container text-center">
+        <h4 class="fw-bold mb-3">🌏 NusantaraVibe</h4>
+
+        <p class="text-secondary mb-0">
+          Menjelajahi Budaya, Menjaga Identitas Nusantara
+        </p>
+      </div>
     </footer>
 
-    <!-- Script: jQuery, Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
-</body>
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>

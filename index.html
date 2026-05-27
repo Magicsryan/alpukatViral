@@ -1,731 +1,592 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>NusantaraVibes</title>
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<script src="script.js"></script>
-<style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <script src="script.js"></script>
+  <style></style>
 
-</style>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+      <div class="container">
+        <!-- BRAND / LOGO -->
+        <a
+          class="navbar-brand d-flex align-items-center fw-bold text-warning"
+          href="index.html"
+        >
+          <!-- LOGO -->
+          <img
+            src="../image/logo.png"
+            alt="Logo NusantaraVibes"
+            style="
+              width: 42px;
+              height: 42px;
+              object-fit: cover;
+              border-radius: 50%;
+              margin-right: 12px;
+              border: 2px solid #ffc107;
+              padding: 2px;
+              background-color: white;
+            "
+          />
 
-<body>
-
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
-
-    <div class="container">
-
-        <a class="navbar-brand fw-bold text-warning" href="#">
-            🌏 NUSANTARAVIBES
+          <!-- TEXT -->
+          <span class="fs-5"> NUSANTARAVIBES </span>
         </a>
 
-        <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarNav">
-
-            <span class="navbar-toggler-icon"></span>
-
+        <!-- TOGGLER -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
         </button>
 
+        <!-- MENU -->
         <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-semibold text-warning"
+                href="index.html"
+              >
+                Beranda
+              </a>
+            </li>
 
-            <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html"> Tentang </a>
+            </li>
 
-                <li class="nav-item">
-                    <a class="nav-link active" href="index.html">
-                        Beranda
-                    </a>
-                </li>
+            <li class="nav-item">
+              <a class="nav-link" href="destinasi.html"> Destinasi </a>
+            </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="tentang.html">
-                        Tentang
-                    </a>
-                </li>
+            <li class="nav-item">
+              <a class="nav-link" href="panduan.html"> Panduan Wisata </a>
+            </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="destinasi.html">
-                        Destinasi
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="panduan.html">
-                        Panduan Wisata
-                    </a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="kontak.html">
-                        Kontak
-                    </a>
-                </li>
-
-            </ul>
-
+            <li class="nav-item">
+              <a class="nav-link" href="kontak.html"> Kontak </a>
+            </li>
+          </ul>
         </div>
+      </div>
+    </nav>
 
-    </div>
-
-</nav>
-
-<!-- =========================
+    <!-- =========================
      HERO SECTION
 ========================= -->
 
-<section
-class="vh-100 d-flex align-items-center text-center text-white"
-style="
-background:
-linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-url('https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1600&auto=format&fit=crop');
-background-size: cover;
-background-position: center;
-">
-
-    <div class="container">
-
+    <section
+      class="vh-100 d-flex align-items-center text-center text-white"
+      style="
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url(&quot;https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1600&auto=format&fit=crop&quot;);
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <div class="container">
         <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h1 class="display-4 fw-bold mb-4">
+              Jelajahi Pesona & Sejarah
+              <span class="text-warning"> Nusantara </span>
+            </h1>
 
-            <div class="col-lg-8">
+            <p class="lead mb-5">Temukan Keindahan Tersembunyi Indonesia</p>
 
-                <h1 class="display-4 fw-bold mb-4">
-                    Jelajahi Pesona &
-                    Sejarah
-                    <span class="text-warning">
-                        Nusantara
-                    </span>
-
-                </h1>
-
-                <p class="lead mb-5">
-                    Temukan Keindahan Tersembunyi Indonesia
-                </p>
-
-                <a href="#beranda" class="btn btn-warning btn-lg" onclick="enableScroll()">Eksplor Budaya</a>
-
-            </div>
-
+            <a
+              href="#beranda"
+              class="btn btn-warning btn-lg"
+              onclick="enableScroll()"
+              >Eksplor Budaya</a
+            >
+          </div>
         </div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-
-<section class="py-5" id="features" style="background: linear-gradient(to bottom, #f8f5ef, #ffffff);">
-    <div class="container" id="beranda">
-
+    <section
+      class="py-5"
+      id="features"
+      style="background: linear-gradient(to bottom, #f8f5ef, #ffffff)"
+    >
+      <div class="container" id="beranda">
         <!-- Heading -->
         <div class="text-center mb-5">
-            <h6 class="text-uppercase fw-bold text-success letter-spacing">
-                NusantaraVibe
-            </h6>
+          <h6 class="text-uppercase fw-bold text-success letter-spacing">
+            NusantaraVibe
+          </h6>
 
-            <h2 class="fw-bold display-5 mb-3" style="color: #4E342E;">
-                Apa yang Bisa Kamu Temukan?
-            </h2>
+          <h2 class="fw-bold display-5 mb-3" style="color: #4e342e">
+            Apa yang Bisa Kamu Temukan?
+          </h2>
 
-            <p class="text-muted mx-auto" style="max-width: 750px;">
-                Jelajahi kekayaan budaya Indonesia melalui desa adat, situs sejarah,
-                filosofi lokal, hingga cerita rakyat yang diwariskan turun-temurun.
-            </p>
+          <p class="text-muted mx-auto" style="max-width: 750px">
+            Jelajahi kekayaan budaya Indonesia melalui desa adat, situs sejarah,
+            filosofi lokal, hingga cerita rakyat yang diwariskan turun-temurun.
+          </p>
         </div>
 
         <!-- Card Section -->
         <div class="row g-4">
-
-            <!-- Card 1 -->
-            <div class="col-lg-4 col-md-6" >
-                <div class="card feature-card border-0 h-100 shadow-sm">
-                    <div class="card-body p-4 text-center">
-
-                        <div class="icon-box mb-4">
-                            <i class="bi bi-house-heart-fill"></i>
-                        </div>
-
-                        <h4 class="fw-bold mb-3">
-                            Desa Adat Nusantara
-                        </h4>
-
-                        <p class="text-muted">
-                            Temukan kehidupan tradisional masyarakat adat Indonesia
-                            yang masih menjaga budaya leluhur dan kearifan lokal.
-                        </p>
-
-                    </div>
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card feature-card border-0 h-100 shadow-sm">
+              <div class="card-body p-4 text-center">
+                <div class="icon-box mb-4">
+                  <i class="bi bi-house-heart-fill"></i>
                 </div>
+
+                <h4 class="fw-bold mb-3">Desa Adat Nusantara</h4>
+
+                <p class="text-muted">
+                  Temukan kehidupan tradisional masyarakat adat Indonesia yang
+                  masih menjaga budaya leluhur dan kearifan lokal.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 2 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="card feature-card border-0 h-100 shadow-sm">
-                    <div class="card-body p-4 text-center">
-
-                        <div class="icon-box mb-4">
-                            <i class="bi bi-bank2"></i>
-                        </div>
-
-                        <h4 class="fw-bold mb-3">
-                            Situs Sejarah Tersembunyi
-                        </h4>
-
-                        <p class="text-muted">
-                            Jelajahi tempat-tempat bersejarah yang jarang diketahui,
-                            namun menyimpan cerita luar biasa dari masa lampau.
-                        </p>
-
-                    </div>
+          <!-- Card 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card feature-card border-0 h-100 shadow-sm">
+              <div class="card-body p-4 text-center">
+                <div class="icon-box mb-4">
+                  <i class="bi bi-bank2"></i>
                 </div>
+
+                <h4 class="fw-bold mb-3">Situs Sejarah Tersembunyi</h4>
+
+                <p class="text-muted">
+                  Jelajahi tempat-tempat bersejarah yang jarang diketahui, namun
+                  menyimpan cerita luar biasa dari masa lampau.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 3 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="card feature-card border-0 h-100 shadow-sm">
-                    <div class="card-body p-4 text-center">
-
-                        <div class="icon-box mb-4">
-                            <i class="bi bi-lightbulb-fill"></i>
-                        </div>
-
-                        <h4 class="fw-bold mb-3">
-                            Filosofi Budaya Lokal
-                        </h4>
-
-                        <p class="text-muted">
-                            Pelajari makna mendalam di balik tradisi, simbol,
-                            rumah adat, hingga upacara budaya Nusantara.
-                        </p>
-
-                    </div>
+          <!-- Card 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card feature-card border-0 h-100 shadow-sm">
+              <div class="card-body p-4 text-center">
+                <div class="icon-box mb-4">
+                  <i class="bi bi-lightbulb-fill"></i>
                 </div>
+
+                <h4 class="fw-bold mb-3">Filosofi Budaya Lokal</h4>
+
+                <p class="text-muted">
+                  Pelajari makna mendalam di balik tradisi, simbol, rumah adat,
+                  hingga upacara budaya Nusantara.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 4 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="card feature-card border-0 h-100 shadow-sm">
-                    <div class="card-body p-4 text-center">
-
-                        <div class="icon-box mb-4">
-                            <i class="bi bi-images"></i>
-                        </div>
-
-                        <h4 class="fw-bold mb-3">
-                            Galeri Interaktif
-                        </h4>
-
-                        <p class="text-muted">
-                            Nikmati foto, video, dan dokumentasi budaya Indonesia
-                            dengan tampilan visual yang modern dan menarik.
-                        </p>
-
-                    </div>
+          <!-- Card 4 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card feature-card border-0 h-100 shadow-sm">
+              <div class="card-body p-4 text-center">
+                <div class="icon-box mb-4">
+                  <i class="bi bi-images"></i>
                 </div>
+
+                <h4 class="fw-bold mb-3">Galeri Interaktif</h4>
+
+                <p class="text-muted">
+                  Nikmati foto, video, dan dokumentasi budaya Indonesia dengan
+                  tampilan visual yang modern dan menarik.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 5 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="card feature-card border-0 h-100 shadow-sm">
-                    <div class="card-body p-4 text-center">
-
-                        <div class="icon-box mb-4">
-                            <i class="bi bi-book-half"></i>
-                        </div>
-
-                        <h4 class="fw-bold mb-3">
-                            Cerita & Legenda
-                        </h4>
-
-                        <p class="text-muted">
-                            Baca kisah rakyat, legenda daerah, dan cerita turun-temurun
-                            yang menjadi bagian identitas budaya Indonesia.
-                        </p>
-
-                    </div>
+          <!-- Card 5 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card feature-card border-0 h-100 shadow-sm">
+              <div class="card-body p-4 text-center">
+                <div class="icon-box mb-4">
+                  <i class="bi bi-book-half"></i>
                 </div>
+
+                <h4 class="fw-bold mb-3">Cerita & Legenda</h4>
+
+                <p class="text-muted">
+                  Baca kisah rakyat, legenda daerah, dan cerita turun-temurun
+                  yang menjadi bagian identitas budaya Indonesia.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 6 -->
-            <div class="col-lg-4 col-md-6">
-                <div class="card feature-card border-0 h-100 shadow-sm">
-                    <div class="card-body p-4 text-center">
-
-                        <div class="icon-box mb-4">
-                            <i class="bi bi-compass-fill"></i>
-                        </div>
-
-                        <h4 class="fw-bold mb-3">
-                            Wisata Edukatif
-                        </h4>
-
-                        <p class="text-muted">
-                            Dapatkan rekomendasi perjalanan budaya yang cocok
-                            untuk pelajar, wisatawan, maupun pecinta sejarah.
-                        </p>
-
-                    </div>
+          <!-- Card 6 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card feature-card border-0 h-100 shadow-sm">
+              <div class="card-body p-4 text-center">
+                <div class="icon-box mb-4">
+                  <i class="bi bi-compass-fill"></i>
                 </div>
-            </div>
 
+                <h4 class="fw-bold mb-3">Wisata Edukatif</h4>
+
+                <p class="text-muted">
+                  Dapatkan rekomendasi perjalanan budaya yang cocok untuk
+                  pelajar, wisatawan, maupun pecinta sejarah.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section id="contentSection" class="py-5 bg-light">
-
-    <div class="container py-5">
-
+    <section id="contentSection" class="py-5 bg-light">
+      <div class="container py-5">
         <div class="text-center mb-5">
+          <h2 class="fw-bold">Kenapa NusantaraVibes?</h2>
 
-            <h2 class="fw-bold">
-                Kenapa NusantaraVibes?
-            </h2>
-
-            <p class="text-muted">
-                Temukan pengalaman budaya Indonesia dengan cara modern.
-            </p>
-
+          <p class="text-muted">
+            Temukan pengalaman budaya Indonesia dengan cara modern.
+          </p>
         </div>
 
         <div class="row g-4">
-
-            <!-- Card 1 -->
-            <div class="col-md-4">
-
-                <div class="card h-100 border-0 shadow">
-
-                    <div class="card-body text-center p-5">
-
-                        <div class="mb-4">
-
-                            <i class="fas fa-book-open fa-4x text-warning"></i>
-
-                        </div>
-
-                        <h4 class="fw-bold">
-                            Ensiklopedia Budaya
-                        </h4>
-
-                        <p class="text-muted">
-
-                            Informasi lengkap filosofi, sejarah,
-                            dan kearifan lokal berbagai daerah.
-
-                        </p>
-
-                    </div>
-
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow">
+              <div class="card-body text-center p-5">
+                <div class="mb-4">
+                  <i class="fas fa-book-open fa-4x text-warning"></i>
                 </div>
 
+                <h4 class="fw-bold">Ensiklopedia Budaya</h4>
+
+                <p class="text-muted">
+                  Informasi lengkap filosofi, sejarah, dan kearifan lokal
+                  berbagai daerah.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 2 -->
-            <div class="col-md-4">
-
-                <div class="card h-100 border-0 shadow">
-
-                    <div class="card-body text-center p-5">
-
-                        <div class="mb-4">
-
-                            <i class="fas fa-map-marked-alt fa-4x text-warning"></i>
-
-                        </div>
-
-                        <h4 class="fw-bold">
-                            Panduan Wisata
-                        </h4>
-
-                        <p class="text-muted">
-
-                            Peta interaktif, rute perjalanan,
-                            dan etika berkunjung ke tempat sakral.
-
-                        </p>
-
-                    </div>
-
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow">
+              <div class="card-body text-center p-5">
+                <div class="mb-4">
+                  <i class="fas fa-map-marked-alt fa-4x text-warning"></i>
                 </div>
 
+                <h4 class="fw-bold">Panduan Wisata</h4>
+
+                <p class="text-muted">
+                  Peta interaktif, rute perjalanan, dan etika berkunjung ke
+                  tempat sakral.
+                </p>
+              </div>
             </div>
+          </div>
 
-            <!-- Card 3 -->
-            <div class="col-md-4">
-
-                <div class="card h-100 border-0 shadow">
-
-                    <div class="card-body text-center p-5">
-
-                        <div class="mb-4">
-
-                            <i class="fas fa-leaf fa-4x text-warning"></i>
-
-                        </div>
-
-                        <h4 class="fw-bold">
-                            Pelestarian Alam
-                        </h4>
-
-                        <p class="text-muted">
-
-                            Dokumentasi tempat konservasi dan hubungan
-                            masyarakat dengan alam Indonesia.
-
-                        </p>
-
-                    </div>
-
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow">
+              <div class="card-body text-center p-5">
+                <div class="mb-4">
+                  <i class="fas fa-leaf fa-4x text-warning"></i>
                 </div>
 
-            </div>
+                <h4 class="fw-bold">Pelestarian Alam</h4>
 
+                <p class="text-muted">
+                  Dokumentasi tempat konservasi dan hubungan masyarakat dengan
+                  alam Indonesia.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-
-    </div>
-
-</section>
-<section class="py-5 destination-section" id="destinations">
-
-    <div class="container">
-
+      </div>
+    </section>
+    <section class="py-5 destination-section" id="destinations">
+      <div class="container">
         <!-- Heading -->
         <div class="text-center mb-5">
+          <h6 class="text-uppercase fw-bold text-success destination-subtitle">
+            NusantaraVibe Destination
+          </h6>
 
-            <h6 class="text-uppercase fw-bold text-success destination-subtitle">
-                NusantaraVibe Destination
-            </h6>
+          <h2 class="display-5 fw-bold mb-3 destination-title">
+            Destinasi Budaya Pilihan
+          </h2>
 
-            <h2 class="display-5 fw-bold mb-3 destination-title">
-                Destinasi Budaya Pilihan
-            </h2>
-
-            <p class="text-muted mx-auto destination-desc">
-                Temukan berbagai desa adat, situs sejarah, dan tempat budaya
-                terbaik Indonesia yang menyimpan cerita, tradisi, dan keindahan
-                Nusantara yang autentik.
-            </p>
-
+          <p class="text-muted mx-auto destination-desc">
+            Temukan berbagai desa adat, situs sejarah, dan tempat budaya terbaik
+            Indonesia yang menyimpan cerita, tradisi, dan keindahan Nusantara
+            yang autentik.
+          </p>
         </div>
 
         <!-- Card Destinasi -->
         <div class="row g-4">
+          <!-- CARD 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card border-0 shadow-lg h-100">
+              <div class="destination-image">
+                <img
+                  src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop"
+                  class="img-fluid w-100"
+                  alt="Desa Wae Rebo"
+                />
 
-            <!-- CARD 1 -->
-            <div class="col-lg-4 col-md-6">
-
-                <div class="card destination-card border-0 shadow-lg h-100">
-
-                    <div class="destination-image">
-
-                        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop"
-                            class="img-fluid w-100"
-                            alt="Desa Wae Rebo">
-
-                        <div class="destination-overlay">
-                            <span>NTT</span>
-                        </div>
-
-                    </div>
-
-                    <div class="card-body p-4">
-
-                        <h3 class="fw-bold mb-3">
-                            Desa Wae Rebo
-                        </h3>
-
-                        <p class="text-muted mb-4">
-                            Desa adat di pegunungan Flores dengan rumah kerucut
-                            khas Manggarai yang masih mempertahankan budaya leluhur.
-                        </p>
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="destination-location">
-                                <i class="bi bi-geo-alt-fill"></i>
-                                Flores, NTT
-                            </div>
-
-                            <a href="#" class="btn btn-success rounded-pill px-4">
-                                Jelajahi
-                            </a>
-
-                        </div>
-
-                    </div>
-
+                <div class="destination-overlay">
+                  <span>NTT</span>
                 </div>
+              </div>
 
-            </div>
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">Desa Wae Rebo</h3>
 
-            <!-- CARD 2 -->
-            <div class="col-lg-4 col-md-6">
+                <p class="text-muted mb-4">
+                  Desa adat di pegunungan Flores dengan rumah kerucut khas
+                  Manggarai yang masih mempertahankan budaya leluhur.
+                </p>
 
-                <div class="card destination-card border-0 shadow-lg h-100">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="destination-location">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Flores, NTT
+                  </div>
 
-                    <div class="destination-image">
-
-                        <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=1200&auto=format&fit=crop"
-                            class="img-fluid w-100"
-                            alt="Kampung Naga">
-
-                        <div class="destination-overlay">
-                            <span>Jawa Barat</span>
-                        </div>
-
-                    </div>
-
-                    <div class="card-body p-4">
-
-                        <h3 class="fw-bold mb-3">
-                            Kampung Naga
-                        </h3>
-
-                        <p class="text-muted mb-4">
-                            Kampung tradisional Sunda yang terkenal karena tetap
-                            menjaga adat, arsitektur, dan kehidupan sederhana.
-                        </p>
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="destination-location">
-                                <i class="bi bi-geo-alt-fill"></i>
-                                Tasikmalaya
-                            </div>
-
-                            <a href="#" class="btn btn-success rounded-pill px-4">
-                                Jelajahi
-                            </a>
-
-                        </div>
-
-                    </div>
-
+                  <a href="#" class="btn btn-success rounded-pill px-4">
+                    Jelajahi
+                  </a>
                 </div>
-
+              </div>
             </div>
+          </div>
 
-            <!-- CARD 3 -->
-            <div class="col-lg-4 col-md-6">
+          <!-- CARD 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card border-0 shadow-lg h-100">
+              <div class="destination-image">
+                <img
+                  src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=1200&auto=format&fit=crop"
+                  class="img-fluid w-100"
+                  alt="Kampung Naga"
+                />
 
-                <div class="card destination-card border-0 shadow-lg h-100">
-
-                    <div class="destination-image">
-
-                        <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1200&auto=format&fit=crop"
-                            class="img-fluid w-100"
-                            alt="Desa Penglipuran">
-
-                        <div class="destination-overlay">
-                            <span>Bali</span>
-                        </div>
-
-                    </div>
-
-                    <div class="card-body p-4">
-
-                        <h3 class="fw-bold mb-3">
-                            Desa Penglipuran
-                        </h3>
-
-                        <p class="text-muted mb-4">
-                            Desa wisata terkenal dengan suasana asri, budaya Bali
-                            yang kuat, dan tata lingkungan yang sangat bersih.
-                        </p>
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="destination-location">
-                                <i class="bi bi-geo-alt-fill"></i>
-                                Bangli, Bali
-                            </div>
-
-                            <a href="#" class="btn btn-success rounded-pill px-4">
-                                Jelajahi
-                            </a>
-
-                        </div>
-
-                    </div>
-
+                <div class="destination-overlay">
+                  <span>Jawa Barat</span>
                 </div>
+              </div>
 
-            </div>
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">Kampung Naga</h3>
 
-            <!-- CARD 4 -->
-            <div class="col-lg-4 col-md-6">
+                <p class="text-muted mb-4">
+                  Kampung tradisional Sunda yang terkenal karena tetap menjaga
+                  adat, arsitektur, dan kehidupan sederhana.
+                </p>
 
-                <div class="card destination-card border-0 shadow-lg h-100">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="destination-location">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Tasikmalaya
+                  </div>
 
-                    <div class="destination-image">
-
-                        <img src="https://images.unsplash.com/photo-1604999333679-b86d54738315?q=80&w=1200&auto=format&fit=crop"
-                            class="img-fluid w-100"
-                            alt="Candi Muaro Jambi">
-
-                        <div class="destination-overlay">
-                            <span>Jambi</span>
-                        </div>
-
-                    </div>
-
-                    <div class="card-body p-4">
-
-                        <h3 class="fw-bold mb-3">
-                            Candi Muaro Jambi
-                        </h3>
-
-                        <p class="text-muted mb-4">
-                            Kompleks percandian Buddha terbesar di Asia Tenggara
-                            yang menyimpan sejarah penting peradaban Nusantara.
-                        </p>
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="destination-location">
-                                <i class="bi bi-geo-alt-fill"></i>
-                                Muaro Jambi
-                            </div>
-
-                            <a href="#" class="btn btn-success rounded-pill px-4">
-                                Jelajahi
-                            </a>
-
-                        </div>
-
-                    </div>
-
+                  <a href="#" class="btn btn-success rounded-pill px-4">
+                    Jelajahi
+                  </a>
                 </div>
-
+              </div>
             </div>
+          </div>
 
-            <!-- CARD 5 -->
-            <div class="col-lg-4 col-md-6">
+          <!-- CARD 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card border-0 shadow-lg h-100">
+              <div class="destination-image">
+                <img
+                  src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1200&auto=format&fit=crop"
+                  class="img-fluid w-100"
+                  alt="Desa Penglipuran"
+                />
 
-                <div class="card destination-card border-0 shadow-lg h-100">
-
-                    <div class="destination-image">
-
-                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
-                            class="img-fluid w-100"
-                            alt="Benteng Rotterdam">
-
-                        <div class="destination-overlay">
-                            <span>Sulawesi Selatan</span>
-                        </div>
-
-                    </div>
-
-                    <div class="card-body p-4">
-
-                        <h3 class="fw-bold mb-3">
-                            Benteng Rotterdam
-                        </h3>
-
-                        <p class="text-muted mb-4">
-                            Benteng bersejarah peninggalan Kerajaan Gowa dan kolonial
-                            Belanda yang menjadi ikon budaya Makassar.
-                        </p>
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="destination-location">
-                                <i class="bi bi-geo-alt-fill"></i>
-                                Makassar
-                            </div>
-
-                            <a href="#" class="btn btn-success rounded-pill px-4">
-                                Jelajahi
-                            </a>
-
-                        </div>
-
-                    </div>
-
+                <div class="destination-overlay">
+                  <span>Bali</span>
                 </div>
+              </div>
 
-            </div>
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">Desa Penglipuran</h3>
 
-            <!-- CARD 6 -->
-            <div class="col-lg-4 col-md-6">
+                <p class="text-muted mb-4">
+                  Desa wisata terkenal dengan suasana asri, budaya Bali yang
+                  kuat, dan tata lingkungan yang sangat bersih.
+                </p>
 
-                <div class="card destination-card border-0 shadow-lg h-100">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="destination-location">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Bangli, Bali
+                  </div>
 
-                    <div class="destination-image">
-
-                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop"
-                            class="img-fluid w-100"
-                            alt="Danau Toba">
-
-                        <div class="destination-overlay">
-                            <span>Sumatera Utara</span>
-                        </div>
-
-                    </div>
-
-                    <div class="card-body p-4">
-
-                        <h3 class="fw-bold mb-3">
-                            Danau Toba
-                        </h3>
-
-                        <p class="text-muted mb-4">
-                            Danau vulkanik terbesar di Indonesia dengan budaya Batak
-                            yang kaya akan tradisi dan filosofi kehidupan.
-                        </p>
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="destination-location">
-                                <i class="bi bi-geo-alt-fill"></i>
-                                Sumatera Utara
-                            </div>
-
-                            <a href="#" class="btn btn-success rounded-pill px-4">
-                                Jelajahi
-                            </a>
-
-                        </div>
-
-                    </div>
-
+                  <a href="#" class="btn btn-success rounded-pill px-4">
+                    Jelajahi
+                  </a>
                 </div>
-
+              </div>
             </div>
+          </div>
 
+          <!-- CARD 4 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card border-0 shadow-lg h-100">
+              <div class="destination-image">
+                <img
+                  src="https://images.unsplash.com/photo-1604999333679-b86d54738315?q=80&w=1200&auto=format&fit=crop"
+                  class="img-fluid w-100"
+                  alt="Candi Muaro Jambi"
+                />
+
+                <div class="destination-overlay">
+                  <span>Jambi</span>
+                </div>
+              </div>
+
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">Candi Muaro Jambi</h3>
+
+                <p class="text-muted mb-4">
+                  Kompleks percandian Buddha terbesar di Asia Tenggara yang
+                  menyimpan sejarah penting peradaban Nusantara.
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="destination-location">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Muaro Jambi
+                  </div>
+
+                  <a href="#" class="btn btn-success rounded-pill px-4">
+                    Jelajahi
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card border-0 shadow-lg h-100">
+              <div class="destination-image">
+                <img
+                  src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
+                  class="img-fluid w-100"
+                  alt="Benteng Rotterdam"
+                />
+
+                <div class="destination-overlay">
+                  <span>Sulawesi Selatan</span>
+                </div>
+              </div>
+
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">Benteng Rotterdam</h3>
+
+                <p class="text-muted mb-4">
+                  Benteng bersejarah peninggalan Kerajaan Gowa dan kolonial
+                  Belanda yang menjadi ikon budaya Makassar.
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="destination-location">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Makassar
+                  </div>
+
+                  <a href="#" class="btn btn-success rounded-pill px-4">
+                    Jelajahi
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 6 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card border-0 shadow-lg h-100">
+              <div class="destination-image">
+                <img
+                  src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop"
+                  class="img-fluid w-100"
+                  alt="Danau Toba"
+                />
+
+                <div class="destination-overlay">
+                  <span>Sumatera Utara</span>
+                </div>
+              </div>
+
+              <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">Danau Toba</h3>
+
+                <p class="text-muted mb-4">
+                  Danau vulkanik terbesar di Indonesia dengan budaya Batak yang
+                  kaya akan tradisi dan filosofi kehidupan.
+                </p>
+
+                <div class="d-flex justify-content-between align-items-center">
+                  <div class="destination-location">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Sumatera Utara
+                  </div>
+
+                  <a href="#" class="btn btn-success rounded-pill px-4">
+                    Jelajahi
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-    </div>
-
-</section>
-
-<!-- =========================
+    <!-- =========================
      FOOTER
 ========================= -->
 
-<footer class="bg-dark text-white text-center py-4">
-
-    <div class="container">
-
+    <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
         <p class="mb-0">
-            &copy; 2026 NusantaraVibes | Tugas Akhir Perancangan Web
+          &copy; 2026 NusantaraVibes | Tugas Akhir Perancangan Web
         </p>
+      </div>
+    </footer>
 
-    </div>
-
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
